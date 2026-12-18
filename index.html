@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Herlina Ayu Pertiwi ✨</title>
+  <!-- Google Fonts biar tulisannya bulat & lucu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Menghubungkan ke file CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Dekorasi gelembung background -->
+  <div class="bg-decor">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🌸 Herlina<span>.dev</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#tentang">Tentang Aku</a></li>
+        <li><a href="#hobi">Hobi</a></li>
+        <li><a href="#belajar">Pembelajaran</a></li>
+        <li><a href="#kontak">Sapa Aku</a></li>
+      </ul>
+    </nav>
+    <button id="themeBtn" class="theme-btn" title="Ganti Nuansa Warna">🎀 Ganti Tema</button>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Data Diri -->
+    <section id="tentang" class="hero card">
+      <div class="avatar-box">
+        <div class="avatar-circle">👧🏻</div>
+        <span class="badge-age">16 Tahun ✨</span>
+      </div>
+
+      <div class="hero-info">
+        <p class="greeting">Haii, selamat datang di duniaku! 💖</p>
+        <h1>Herlina Ayu Pertiwi</h1>
+        <p class="school">🏫 Siswi <strong>SMA Negeri 1 Siman</strong></p>
+        <p class="bio">
+          Aku siswi SMA yang suka belajar hal baru di dunia web development,
+          hobi main game buat seru-seruan, jalan-jalan menikmati tempat baru,
+          dan main voli bareng teman-teman! 🏐✨
+        </p>
+
+        <div class="biodata-pills">
+          <div class="pill">🎂 Umur: <strong>16 Tahun</strong></div>
+          <div class="pill">🎒 Sekolah: <strong>SMAN 1 Siman</strong></div>
+          <div class="pill">💻 Minat: <strong>Web Design</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Hobi -->
+    <section id="hobi" class="section">
+      <h2 class="section-title">✨ Hobi Favoritku ✨</h2>
+      <div class="grid-3">
+        <div class="hobby-card card" data-hobby="Main Game">
+          <div class="icon">🎮</div>
+          <h3>Main Game</h3>
+          <p>Mengisi waktu luang dengan main game seru, melatih fokus, strategi, dan kerja sama tim.</p>
+          <button class="mini-btn" onclick="tampilkanPesanHobi('Main Game 🎮')">Lihat Catatan</button>
+        </div>
+
+        <div class="hobby-card card" data-hobby="Traveling">
+          <div class="icon">✈️</div>
+          <h3>Traveling</h3>
+          <p>Suka jalan-jalan, eksplor tempat wisata estetik, foto-foto, dan cari pengalaman baru.</p>
+          <button class="mini-btn" onclick="tampilkanPesanHobi('Traveling ✈️')">Lihat Catatan</button>
+        </div>
+
+        <div class="hobby-card card" data-hobby="Voli">
+          <div class="icon">🏐</div>
+          <h3>Main Voli</h3>
+          <p>Olahraga favorit biar tetap sehat, aktif, kompak bareng tim, dan semangat terus!</p>
+          <button class="mini-btn" onclick="tampilkanPesanHobi('Main Voli 🏐')">Lihat Catatan</button>
+        </div>
+      </div>
+      <p id="hobbyOutput" class="output-box hidden"></p>
+    </section>
+
+    <!-- Bagian Pembelajaran HTML, CSS, JS (Terhubung) -->
+    <section id="belajar" class="section">
+      <h2 class="section-title">📚 Pembelajaran yang Sudah Dilakukan</h2>
+      <p class="section-subtitle">
+        Klik salah satu materi di bawah ini untuk melihat apa yang sudah kupelajari dan bagaimana ketiganya saling terhubung!
+      </p>
+
+      <div class="learning-tabs">
+        <button class="tab-btn active" data-tab="html">🧱 HTML</button>
+        <button class="tab-btn" data-tab="css">🎨 CSS</button>
+        <button class="tab-btn" data-tab="js">⚡ JavaScript</button>
+      </div>
+
+      <div class="learning-content card">
+        <div id="tab-html" class="tab-panel active">
+          <h3>🧱 HTML (Kerangka Website)</h3>
+          <p>
+            Di pembelajaran HTML, aku belajar membuat struktur halaman web seperti judul (<code>&lt;h1&gt;</code>),
+            paragraf (<code>&lt;p&gt;</code>), daftar, tombol, dan menghubungkan file CSS serta JavaScript ke dalam halaman.
+          </p>
+          <div class="progress-wrap">
+            <span>Pemahaman HTML</span>
+            <div class="progress-bar"><div class="progress-fill" style="width: 85%;">85%</div></div>
+          </div>
+        </div>
+
+        <div id="tab-css" class="tab-panel">
+          <h3>🎨 CSS (Tampilan & Desain Lucu)</h3>
+          <p>
+            Di pembelajaran CSS, aku belajar mempercantik web dengan warna pastel, font lucu, layout Flexbox & Grid,
+            sudut membulat (<code>border-radius</code>), bayangan lembut, dan animasi hover.
+          </p>
+          <div class="progress-wrap">
+            <span>Pemahaman CSS</span>
+            <div class="progress-bar"><div class="progress-fill" style="width: 80%;">80%</div></div>
+          </div>
+        </div>
+
+        <div id="tab-js" class="tab-panel">
+          <h3>⚡ JavaScript (Interaksi & Logika)</h3>
+          <p>
+            Di pembelajaran JavaScript, aku belajar membuat website jadi hidup! Seperti mengganti tema warna,
+            membuat tab materi yang bisa diklik, menampilkan pesan interaktif, dan merespons aksi pengguna.
+          </p>
+          <div class="progress-wrap">
+            <span>Pemahaman JavaScript</span>
+            <div class="progress-bar"><div class="progress-fill" style="width: 75%;">75%</div></div>
+          </div>
+        </div>
+
+        <!-- Mini Demo Gabungan HTML + CSS + JS -->
+        <div class="connected-box">
+          <h4>🔗 Bukti HTML + CSS + JS Terhubung:</h4>
+          <p>Klik tombol hati di bawah ini untuk memberi semangat ke Herlina!</p>
+          <button id="likeBtn" class="like-btn">💖 Kirim Semangat (<span id="likeCount">0</span>)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Sapa Aku -->
+    <section id="kontak" class="section">
+      <div class="card contact-card">
+        <h2>💌 Sapa Herlina!</h2>
+        <p>Tulis namamu dan klik kirim untuk menyapa aku secara langsung di halaman ini.</p>
+        <form id="greetForm" class="greet-form">
+          <input type="text" id="visitorName" placeholder="Tulis namamu di sini..." required />
+          <button type="submit" class="send-btn">Kirim Sapaan 🌸</button>
+        </form>
+        <p id="greetMessage" class="greet-result"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dibuat dengan 💖 oleh <strong>Herlina Ayu Pertiwi</strong> • SMA Negeri 1 Siman</p>
+  </footer>
+
+  <!-- Menghubungkan ke file JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
